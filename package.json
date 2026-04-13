@@ -1,0 +1,20 @@
+{
+  "name": "server",
+  "version": "0.0.1",
+  "description": "Servidor HTTP com monitoramento de uso de memória RAM em tempo real",
+  "keywords": [
+    "nodejs", 
+    "monitoramento", 
+    "ram", 
+    "http-server", 
+    "backend", 
+    "api"
+  ],
+  "license": "MIT",
+  "author": "Ana Kelly Vale",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
